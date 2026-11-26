@@ -1,0 +1,19 @@
+# Abaikan semua file root
+/*
+
+# Kecuali folder frontend
+!/frontend/
+
+# Kecuali file .gitignore ini sendiri
+!.gitignore
+
+# Ignore node_modules in frontend
+frontend/node_modules/
+
+
+# Kecuali folder .github (Pages workflow)
+!/.github/
+
+# Ignore build output
+frontend/build/
+frontend/dist/
